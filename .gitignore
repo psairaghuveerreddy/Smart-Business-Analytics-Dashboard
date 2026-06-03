@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+Executive_Report.pdf
+
+bar_chart.png
+forecast.png
+heatmap.png
+histogram.png
+line_chart.png
